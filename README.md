@@ -121,7 +121,7 @@ curl -X POST http://127.0.0.1:6001/v1/audio/speech \
   --output speech.wav
 ```
 
-局域网内其他程序把 `127.0.0.1` 换成 Mac 的局域网 IP，例如 `http://192.168.31.69:6001/v1/audio/speech`。请求中的 `model` 字段可以省略，服务固定使用本机的 VoxCPM2 8bit 模型。
+局域网内其他程序把 `127.0.0.1` 换成 Mac 的局域网 IP，例如 `http://192.168.x.x:6001/v1/audio/speech`。请求中的 `model` 字段可以省略，服务固定使用本机的 VoxCPM2 8bit 模型。
 
 ### 请求字段
 
